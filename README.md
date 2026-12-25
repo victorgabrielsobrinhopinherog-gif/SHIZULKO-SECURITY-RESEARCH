@@ -1,123 +1,306 @@
-<div align="center">"SHIZULKO HACKING"
+<div align="center">
 
-INDEPENDENT SECURITY RESEARCH
+<!-- ================================================= -->
+<!-- SHIZULKO // ZERO DAY RESEARCH                     -->
+<!-- INDEPENDENT CYBERSECURITY RESEARCH LAB            -->
+<!-- ================================================= -->
 
-ETHICAL HACKING · BUG BOUNTY · CYBERSECURITY · SECURITY RESEARCH
+<h1>
+  <span style="color:#168BFF;">SHIZULKO</span>
+  <br>
+  <sub>// ZERO DAY RESEARCH</sub>
+</h1>
 
-""Research" (https://img.shields.io/badge/FOCUS-SECURITY_RESEARCH-00FF66?style=for-the-badge)" (#)
-""Ethical" (https://img.shields.io/badge/MISSION-ETHICAL_HACKING-111111?style=for-the-badge)" (#)
-""Open Source" (https://img.shields.io/badge/BUILD-OPEN_SOURCE-444444?style=for-the-badge)" (#)
+<p>
+  <strong>INDEPENDENT CYBERSECURITY RESEARCH LAB</strong>
+</p>
 
-THINK LIKE AN ATTACKER. ANALYZE LIKE A RESEARCHER. DEFEND LIKE A PROFESSIONAL.
+<p>
+  <code>OFFENSIVE SECURITY</code> ·
+  <code>DEFENSIVE ENGINEERING</code> ·
+  <code>VULNERABILITY RESEARCH</code>
+</p>
 
-</div>---
+<br>
 
-"01 // OPERATOR IDENTITY"
+<img src="https://img.shields.io/badge/IDENTITY-SHIZULKO-168BFF?style=for-the-badge&labelColor=050B14" />
+<img src="https://img.shields.io/badge/FOCUS-SECURITY_RESEARCH-168BFF?style=for-the-badge&labelColor=050B14" />
+<img src="https://img.shields.io/badge/MISSION-ETHICAL_HACKING-168BFF?style=for-the-badge&labelColor=050B14" />
 
-I am SHIZULKO, an independent cybersecurity researcher in development, focused on ethical hacking, vulnerability analysis and digital security.
+<br><br>
 
-My mission is to understand how vulnerabilities affect digital systems, investigate security weaknesses in authorized environments and contribute to a safer internet.
+<h3>
+  KNOW THE WEAKNESS.
+  <br>
+  UNDERSTAND THE EXPLOIT.
+  <br>
+  SECURE THE SYSTEM.
+</h3>
 
-I believe technical knowledge must be combined with responsibility, discipline and evidence.
+<sub>
+  AUTHORIZED RESEARCH ONLY // RESPONSIBLE DISCLOSURE
+</sub>
 
-«SECURITY IS NOT ABOUT BREAKING SYSTEMS. IT'S ABOUT UNDERSTANDING THEM WELL ENOUGH TO PROTECT THEM.»
+</div>
 
-"02 // RESEARCH DOMAINS"
+---
 
-FIELD| FOCUS
-WEB SECURITY| Web application security analysis
-API SECURITY| API testing and access control
-NETWORK SECURITY| Network protocols and analysis
-LINUX SECURITY| Linux systems and hardening
-OSINT| Open-source intelligence
-PYTHON DEVELOPMENT| Security tools and automation
-BUG BOUNTY| Authorized vulnerability research
-REVERSE ENGINEERING| Software behavior analysis
+## 01 // OPERATOR IDENTITY
 
-"03 // TECHNICAL ARSENAL"
+### ENGLISH
 
-LANGUAGES
-"Python" · "JavaScript" · "SQL" · "Bash"
+I am **SHIZULKO**, an independent cybersecurity researcher in development, focused on ethical hacking, vulnerability analysis, application security and security engineering.
 
-ENVIRONMENTS
-"Linux" · "Kali Linux" · "Android" · "Termux"
+My objective is to understand how digital systems operate, investigate potential weaknesses in authorized environments and develop practical knowledge that contributes to stronger security.
 
-SECURITY TOOLS
-"Nmap" · "Burp Suite" · "Wireshark" · "Git"
+This repository serves as my technical research portfolio, documenting experiments, security tools, educational laboratories and technical investigations.
 
-FUNDAMENTALS
-"TCP/IP" · "DNS" · "HTTP/HTTPS" · "REST APIs"
+**Research with purpose. Knowledge with responsibility. Security without compromise.**
 
-Technologies listed represent areas of study and experimentation, not claims of professional certification or mastery.
+### PORTUGUÊS
 
-"04 // SECURITY OPERATIONS"
+Sou **SHIZULKO**, pesquisador independente de cibersegurança em desenvolvimento, com foco em hacking ético, análise de vulnerabilidades, segurança de aplicações e engenharia de segurança.
 
-[ SHIZULKO SECURITY LAB ]
+Meu objetivo é compreender o funcionamento dos sistemas digitais, investigar possíveis falhas em ambientes autorizados e desenvolver conhecimentos práticos que contribuam para uma infraestrutura mais segura.
 
-> INITIALIZING RESEARCH ENVIRONMENT
-> ANALYZING SYSTEM BEHAVIOR
-> INVESTIGATING ATTACK SURFACES
-> TESTING SECURITY CONTROLS
-> DOCUMENTING TECHNICAL EVIDENCE
-> DEVELOPING DEFENSIVE SOLUTIONS
+Este repositório funciona como meu portfólio técnico de pesquisas, documentando experimentos, ferramentas de segurança, laboratórios educacionais e investigações técnicas.
 
-[ STATUS: CONTINUOUS RESEARCH ]
+---
 
-"05 // PROJECTS & INVESTIGATIONS"
+## 02 // RESEARCH DIVISIONS
 
-This repository is dedicated to documenting my technical development and security research.
+| DIVISION | RESEARCH FOCUS |
+|:---|:---|
+| WEB SECURITY | Application security and vulnerability analysis |
+| API SECURITY | Authentication, authorization and access control |
+| NETWORK SECURITY | Protocols, network analysis and infrastructure |
+| LINUX SECURITY | System administration and hardening |
+| OSINT | Open-source intelligence methodologies |
+| SECURITY AUTOMATION | Python tools and security workflows |
+| BUG BOUNTY | Authorized vulnerability discovery |
+| REVERSE ENGINEERING | Software behavior and analysis |
+| ZERO-DAY RESEARCH | Vulnerability research fundamentals |
 
-Planned project categories:
+### ÁREAS DE PESQUISA
 
-- "WEB-SECURITY" — Web security laboratories.
-- "API-RESEARCH" — API security experiments.
-- "PYTHON-TOOLS" — Original security utilities.
-- "LINUX-LAB" — Linux administration and security.
-- "OSINT-RESEARCH" — Public-source research methods.
-- "VULNERABILITY-REPORTS" — Technical research documentation.
+- Segurança de aplicações web.
+- Segurança e testes de APIs.
+- Redes e infraestrutura.
+- Administração e proteção Linux.
+- Inteligência de fontes abertas (OSINT).
+- Automação de segurança com Python.
+- Programas autorizados de Bug Bounty.
+- Fundamentos de pesquisa de vulnerabilidades desconhecidas.
 
-Only authorized testing environments and appropriately disclosed research will be published.
+---
 
-"06 // BUG BOUNTY METHODOLOGY"
+## 03 // TECHNICAL ARSENAL
 
-My research methodology is based on:
+### PROGRAMMING
 
-1. Understanding the target and its authorized scope.
-2. Identifying potential security weaknesses.
-3. Validating findings safely.
-4. Recording reproducible evidence.
-5. Assessing technical impact.
-6. Documenting mitigation and responsible disclosure.
+![Python](https://img.shields.io/badge/Python-168BFF?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-168BFF?style=flat-square&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-168BFF?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-168BFF?style=flat-square&logo=gnubash&logoColor=white)
 
-Authorization first. Evidence always. Responsible disclosure.
+### OPERATING SYSTEMS
 
-"07 // CORE PRINCIPLES"
+![Linux](https://img.shields.io/badge/Linux-168BFF?style=flat-square&logo=linux&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-168BFF?style=flat-square&logo=kalilinux&logoColor=white)
+![Android](https://img.shields.io/badge/Android-168BFF?style=flat-square&logo=android&logoColor=white)
+
+### SECURITY TOOLING
+
+![Nmap](https://img.shields.io/badge/Nmap-168BFF?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-168BFF?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-168BFF?style=flat-square&logo=wireshark&logoColor=white)
+![Git](https://img.shields.io/badge/Git-168BFF?style=flat-square&logo=git&logoColor=white)
+
+### CORE TECHNOLOGIES
+
+`TCP/IP` · `DNS` · `HTTP` · `HTTPS` · `REST API` · `HTML` · `CSS`
+
+*Technologies listed represent tools and areas of study, experimentation and development. They do not imply certification or mastery.*
+
+---
+
+## 04 // SECURITY RESEARCH LAB
+
+```text
++--------------------------------------------------+
+|          SHIZULKO SECURITY RESEARCH LAB           |
++--------------------------------------------------+
+|                                                  |
+|  [01] ENVIRONMENT INITIALIZATION                 |
+|  [02] SYSTEM BEHAVIOR ANALYSIS                   |
+|  [03] ATTACK SURFACE INVESTIGATION               |
+|  [04] SECURITY CONTROL ASSESSMENT                |
+|  [05] VULNERABILITY VALIDATION                   |
+|  [06] TECHNICAL EVIDENCE DOCUMENTATION           |
+|  [07] DEFENSIVE RECOMMENDATIONS                  |
+|                                                  |
++--------------------------------------------------+
+|  STATUS: CONTINUOUS RESEARCH                     |
+|  MODE: AUTHORIZED ENVIRONMENTS ONLY              |
++--------------------------------------------------+
+
+LAB OBJECTIVES
+
+- Understand real-world security concepts.
+- Practice in controlled educational environments.
+- Investigate application behavior.
+- Develop security automation.
+- Document reproducible findings.
+- Study defensive mitigation techniques.
+
+---
+
+05 // PROJECTS & DEVELOPMENT
+
+This repository is designed to become a collection of practical cybersecurity projects.
+
+PROJECT| DESCRIPTION| STATUS
+PYTHON-SEC-TOOLS| Security automation utilities| PLANNED
+WEB-SECURITY-LAB| Web security experiments| PLANNED
+API-SECURITY-LAB| API security research| PLANNED
+LINUX-SEC-LAB| Linux security experiments| PLANNED
+OSINT-TOOLKIT| Open-source research utilities| PLANNED
+SECURITY-REPORTS| Technical vulnerability reports| PLANNED
+
+DEVELOPMENT PHILOSOPHY
+
+Every project should have:
+
+- A clear technical purpose.
+- Documented functionality.
+- Reproducible testing.
+- Usage instructions.
+- Security considerations.
+- Responsible use guidelines.
+
+---
+
+06 // BUG BOUNTY & VULNERABILITY RESEARCH
+
+RESEARCH METHODOLOGY
+
+My approach to vulnerability research follows a structured process:
+
+01 — SCOPE
+
+Understand the target, authorization and program restrictions.
+
+02 — RECONNAISSANCE
+
+Study the permitted attack surface and system behavior.
+
+03 — ANALYSIS
+
+Investigate potential weaknesses using controlled methods.
+
+04 — VALIDATION
+
+Confirm findings safely without unnecessary impact.
+
+05 — DOCUMENTATION
+
+Prepare technical evidence and reproducible steps.
+
+06 — RESPONSIBLE DISCLOSURE
+
+Communicate findings through the appropriate authorized channels.
+
+PRINCIPLES
+
+- Authorization before testing.
+- Evidence before conclusions.
+- Minimal impact during validation.
+- Confidentiality of sensitive information.
+- Responsible disclosure.
+- Respect for program scope.
+
+---
+
+07 // SECURITY PHILOSOPHY
+
+[ SHIZULKO PRINCIPLES ]
 
 01. KNOWLEDGE OVER EGO.
 02. EVIDENCE OVER ASSUMPTIONS.
 03. ETHICS OVER UNAUTHORIZED ACCESS.
 04. RESEARCH OVER APPEARANCE.
 05. SECURITY THROUGH UNDERSTANDING.
+06. RESPONSIBILITY ABOVE EVERYTHING.
 
-"08 // CURRENT MISSION"
+EN: Understanding how systems fail is part of learning how to protect them.
 
-- [x] Establish SHIZULKO HACKING identity.
-- [x] Create a public security research repository.
-- [ ] Develop original Python security tools.
-- [ ] Complete practical security laboratories.
-- [ ] Publish technical research reports.
-- [ ] Build a documented Bug Bounty portfolio.
-- [ ] Contribute to the cybersecurity community.
+PT: Compreender como os sistemas falham faz parte de aprender a protegê-los.
 
-"09 // CONNECT"
+---
 
-SHIZULKO HACKING
+08 // CURRENT OPERATIONS
 
-Independent Security Research
-Ethical Hacking · Vulnerability Research · Digital Security
+RESEARCH ROADMAP
 
-<div align="center">"FIND. ANALYZE. UNDERSTAND. SECURE."
+- [x] Establish SHIZULKO research identity.
+- [x] Create public research repository.
+- [ ] Develop original Python security utilities.
+- [ ] Complete practical web security laboratories.
+- [ ] Study API security and access control.
+- [ ] Publish documented security experiments.
+- [ ] Build a technical vulnerability portfolio.
+- [ ] Participate in eligible Bug Bounty programs.
+- [ ] Contribute to open-source security projects.
 
+OPERATION STATUS: IN PROGRESS.
+
+---
+
+09 // LEARNING & REFERENCES
+
+Knowledge is built through continuous study and practical experimentation.
+
+RESOURCE| SUBJECT
+"OWASP" (https://owasp.org/)| Application security
+"PortSwigger Academy" (https://portswigger.net/web-security)| Web security laboratories
+"MITRE ATT&CK" (https://attack.mitre.org/)| Adversary tactics and techniques
+"NIST" (https://www.nist.gov/cybersecurity)| Cybersecurity frameworks
+"HackerOne" (https://www.hackerone.com/)| Vulnerability disclosure ecosystem
+"Bugcrowd" (https://www.bugcrowd.com/)| Bug bounty ecosystem
+
+---
+
+10 // RESPONSIBLE DISCLOSURE
+
+All security research published here is intended for educational, defensive and authorized purposes.
+
+Testing against third-party systems must only occur with explicit authorization and within the defined scope of the applicable program.
+
+No unauthorized access, disruption, data extraction or privacy violations are part of this research philosophy.
+
+Security research must create value, not harm.
+
+---
+
+11 // CONTACT & IDENTITY
+
+<div align="center">SHIZULKO // ZERO DAY RESEARCH
+
+INDEPENDENT CYBERSECURITY RESEARCH
+
+"ETHICAL HACKING" · "SECURITY RESEARCH" · "BUG BOUNTY"
+
+<br>""GitHub" (https://img.shields.io/badge/GitHub-SHIZULKO-168BFF?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/victorgabrielsobrinhopinherog-gif)
+
+<br><sub>
+FIND. ANALYZE. UNDERSTAND. SECURE.
+</sub><br><sub>
 AUTHORIZED RESEARCH ONLY // RESPONSIBLE DISCLOSURE
+</sub></div>---
+
+<div align="center">SHIZULKO SECURITY RESEARCH LAB
+
+<sub>BUILDING KNOWLEDGE. DOCUMENTING DISCOVERIES. IMPROVING SECURITY.</sub>
 
 </div>
+```
